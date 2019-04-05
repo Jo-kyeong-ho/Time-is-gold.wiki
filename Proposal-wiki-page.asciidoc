@@ -1,7 +1,30 @@
-# Time is gold probosal wiki 
+# Time is gold proposal wiki 
 
 ***
 ## Member
 * Song seok-hyeon 201533650(smreo123@naver.com)
 * Lee jun-soo 201533663(junsoolee96@gmail.com)
 * Cho kyeong-ho 201533671(rjsj195@naver.com)
+
+***
+# Main Goal
+
+Evalute your life's value
+
+Help you to live more valuable life
+
+# Brief description of project
+
+Set valuable or valuless mode
+
+Timer checks your spent time & exchange time to money
+
+You can check your total life value by accumulated money per a day, a week, a month
+
+# Contents
+
+ * Select mode
+
+
+
+
