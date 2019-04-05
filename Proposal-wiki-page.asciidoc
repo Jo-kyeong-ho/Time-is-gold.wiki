@@ -15,7 +15,7 @@ Help you to live more valuable life
 
 # Brief description of project
 
-Set valuable or valuless mode
+Set valuable or valueless mode
 
 Timer checks your spent time & exchange time to money
 
@@ -24,7 +24,68 @@ You can check your total life value by accumulated money per a day, a week, a mo
 # Contents
 
  * Select mode
+  - valuable mode or valueless mode
 
+ * Select detail work
+  - study, sports, drink etc...
 
+ * Time goes on
+  - Timer counts activity time
 
+ * Confirm your valuable activity 
+  - Takes picture and contrast it every rest-time
+
+ * Exchange into money
+  - Your time exchanges into money by valuable or valueless
+  - Each activity has different weights of salary
+
+ * Show your money
+   - At the end of a day, a week, a month you can check your accumulated money
+
+# Key Features
+ * Timer
+  - You can set rest-time on valuable activity But not on valueless activity
+ 
+ * Money
+  - Money raises or reduces in proportion to activity time
+
+ * Image recognition
+  - Takes picture and contrast to confirm your valuable activity
+
+ * Period checking
+  - calculate total money 
+
+# Required technology for implementation
+ * Image similiarty examination algorithm
+
+ * Timer
+
+ * Data is managed by using DB
+
+# Role 
+
+ * Song seok-hyeon
+  - Make timer function
+  - Image analyze algorithm
+  - Make overall report
+
+ * Lee jun-soo
+  - Make GUI
+  - Image analyze algorithm
+  - Make overall report
+
+ * Cho kyeong-ho
+  - Implement DB
+  - Making data managing function
+  - Overall presentation
+  - Make overall report
+
+# Timeline
+  - '19.03.21 - '19.04.04 : Idea derivation & materialization
+  - '19.04.05 - '19.04.11 : GUI & function materalization 
+  - '19.04.25 - '19.05.02 : Implement Timer function & GUI & DB
+  - '19.05.03 - '19.05.09 : Implement overall application without image analyzing
+  - '19.05.10 - '19.05.16 : Implement image analyzng function
+  - '19.05.17 - '19.05.23 : Add image analyzing function to application
+  - '19.05.24 - '19.05.30 : Finish implement application and check error
 
