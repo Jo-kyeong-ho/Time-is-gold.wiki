@@ -29,6 +29,9 @@ You can check your total life value by accumulated money per a day, a week, a mo
  * Select detail work
   - study, sports, drink etc...
 
+ * User change activity's value
+  - At first is selected default value
+
  * Time goes on
   - Timer counts activity time
 
