@@ -17,7 +17,7 @@ so we can check how valuable life we takes.
 *java code management  
 
 *Opencv code management 
--- take picture by camera & image comparison  
+-take picture by camera & image comparison  
 
 *add permission to application
 
@@ -52,29 +52,23 @@ user can check how money gained or lost today.
 
 ## toolbar
 user select which function to execute.
-![login](https://user-images.githubusercontent.com/44523148/49699932-f2f08b80-fc1a-11e8-947d-46fe68f497d4.png) 
 
 ## value timer setting
 User select which behavior to take valuable 
-and select to use saved settings or make new setting with rest time
-![mypage](https://user-images.githubusercontent.com/44523148/49700416-a8264200-fc21-11e8-8758-6d56f4aadbbd.png)  
+and select to use saved settings or make new setting with rest time 
 
 ## waste timer setting
 User select which behavior to take invaluable or not.
 and select to use saved settings or make new setting
-![myproblem](https://user-images.githubusercontent.com/44523148/49700463-3e5a6800-fc22-11e8-8024-e577d1fbedf3.png)
 
 ## valuable mode - take picture
-user takes picture and save pictures to compare images later
-![select category](https://user-images.githubusercontent.com/44523148/49722523-54ab0700-fca8-11e8-9041-bcdd0df87682.png)  
+user takes picture and save pictures to compare images later 
 
 ## valuable mode -show picture
 app shows the picture that taken before activity to user to confirm which pictures has taken
-![problemboard](https://user-images.githubusercontent.com/44523148/49700521-069ff000-fc23-11e8-8ff1-b037aa082551.png)
 
 ## timer
 Show the time and money increase or decrease by animation
-![problemview](https://user-images.githubusercontent.com/44523148/49700618-8a0e1100-fc24-11e8-857a-f2c4b53b7bbe.png)
 
 ## valuable mode - image comparison
 user takes picture to compare with saved picture to check whether user is at the same place or not
@@ -109,11 +103,9 @@ User can check how much money gained or lost in specific period
 -used to make and manage DB   
 
 * openCV 
-- used to take picture and compare image 
+-used to take picture and compare image 
 
 * fragment 
-- used to make more better GUI 
+-used to make more better GUI 
 
 
-# Demo Video link
-https://youtu.be/CoiGLBRhwKQ
