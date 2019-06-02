@@ -2,8 +2,11 @@
 Make timer application that it changes the time into wages so we can check how valuable life we takes.
 
 # Information of member
+
 201533650 송석현
+
 201533663 이준수
+
 201533671 조경호
 
 # Role of each member
