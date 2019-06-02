@@ -13,22 +13,28 @@ so we can check how valuable life we takes.
 
 # Role of each member
 송석현
+
 *java code management  
 
 *Opencv code management 
-- take picture by camera & image comparison  
+-- take picture by camera & image comparison  
 
 *add permission to application
 
 *error detect and fix the code  
 
 조경호
+
 *Make DB
+
 *DB management
+
 *Defensive coding
+
 *error detect 
 
 이준수  
+
 *Make activities
 
 *Make Fragment & toolbar
