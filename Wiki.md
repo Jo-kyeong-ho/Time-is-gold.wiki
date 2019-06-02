@@ -78,7 +78,9 @@ Show the time and money increase or decrease by animation
 
 ## valuable mode - image comparison
 user takes picture to compare with saved picture to check whether user is at the same place or not
+
 user gets 5 changces to compare images, if the user fails to compare, the gained money will be gone and timer finishes.
+
 if user success to compare images user can gain money continuously
 ![evaluate](https://user-images.githubusercontent.com/44523148/49700651-f426b600-fc24-11e8-9cbd-d21ff773b19e.png)
 
