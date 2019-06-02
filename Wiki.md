@@ -1,5 +1,7 @@
 # Main goal
-Make timer application that it changes the time into wages so we can check how valuable life we takes.
+Make timer application that it changes the time into wages
+
+so we can check how valuable life we takes.
 
 # Information of member
 
@@ -12,8 +14,12 @@ Make timer application that it changes the time into wages so we can check how v
 # Role of each member
 송석현
 *java code management  
-*Opencv code management - take picture by camera & image comparison  
+
+*Opencv code management 
+- take picture by camera & image comparison  
+
 *add permission to application
+
 *error detect and fix the code  
 
 조경호
@@ -24,9 +30,13 @@ Make timer application that it changes the time into wages so we can check how v
 
 이준수  
 *Make activities
+
 *Make Fragment & toolbar
+
 *Add Image and gif
+
 *Interlock xml file and java
+
 *Design
 
 
