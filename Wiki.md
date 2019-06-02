@@ -78,19 +78,15 @@ user gets 5 changces to compare images, if the user fails to compare,
 the gained money will be gone and timer finishes.
 
 if user success to compare images user can gain money continuously
-![evaluate](https://user-images.githubusercontent.com/44523148/49700651-f426b600-fc24-11e8-9cbd-d21ff773b19e.png)
 
 ## result page
 app shows how much money user get or lost by activity.
-![upload](https://user-images.githubusercontent.com/44523148/49700708-c5f5a600-fc25-11e8-8459-fc460fc7d49c.png)
 
 ## settings 
 User can add additional activity settings which behavior and how much wages besides default setting.
-![recommend](https://user-images.githubusercontent.com/44523148/49700739-153bd680-fc26-11e8-852d-81b0fbbbebf7.png)
 
 ## account book
 User can check how much money gained or lost in specific period
-![questionboard](https://user-images.githubusercontent.com/44523148/49700774-7bc0f480-fc26-11e8-8f2c-750c7230cef1.png)
 
 ### Key feature
 * user can realize how valuable life lives by money.  
