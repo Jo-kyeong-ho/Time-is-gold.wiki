@@ -53,13 +53,17 @@ We shows tutorial for user to use our apps
 
 ## main page
 user can check how money gained or lost today.
-![KakaoTalk_20190606_141035711](https://user-images.githubusercontent.com/23092112/59008579-df3e7e80-8865-11e9-8a52-c22e54dbbc72.jpg)
+![KakaoTalk_20190606_141036329](https://user-images.githubusercontent.com/23092112/59009077-3bee6900-8867-11e9-9d9a-a28599733990.jpg)
+
 ## toolbar
 user select which function to execute.
-![KakaoTalk_20190606_141036048](https://user-images.githubusercontent.com/23092112/59008577-dd74bb00-8865-11e9-9306-2659e98f1cbe.jpg))
+![KakaoTalk_20190606_141036048](https://user-images.githubusercontent.com/23092112/59008577-dd74bb00-8865-11e9-9306-2659e98f1cbe.jpg)
+
 ## value timer setting
 User select which behavior to take valuable 
 and select to use saved settings or make new setting with rest time 
+
+![KakaoTalk_20190606_141030594](https://user-images.githubusercontent.com/23092112/59009096-4f013900-8867-11e9-9981-df2a257b41ee.jpg)
 
 ## waste timer setting
 User select which behavior to take invaluable or not.
@@ -73,6 +77,8 @@ app shows the picture that taken before activity to user to confirm which pictur
 
 ## timer
 Show the time and money increase or decrease by animation
+
+![KakaoTalk_20190606_141035239](https://user-images.githubusercontent.com/23092112/59009142-64766300-8867-11e9-9739-ec436b3028ce.jpg)
 
 ## valuable mode - image comparison
 user takes picture to compare with saved picture to check whether user is at the same place or not
