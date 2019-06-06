@@ -49,7 +49,7 @@ so we can check how valuable life we takes.
 
 ## How to use?
 We shows tutorial for user to use our apps
-![KakaoTalk_20190606_141035711](https://user-images.githubusercontent.com/23092112/59008579-df3e7e80-8865-11e9-8a52-c22e54dbbc72.jpg)
+![KakaoTalk_20190606_141037215](https://user-images.githubusercontent.com/23092112/59008847-84595700-8866-11e9-8240-b5eb7d229b3f.jpg)
 
 ## main page
 user can check how money gained or lost today.
