@@ -80,7 +80,7 @@ user takes picture and save pictures to compare images later
 ## valuable mode -show picture
 app shows the picture that taken before activity to user to confirm which pictures has taken
 
-![KakaoTalk_20190606_142937552](https://user-images.githubusercontent.com/23092112/59009355-32193580-8868-11e9-9e8b-77fc7dec2589.jpg)
+![KakaoTalk_20190606_143631813](https://user-images.githubusercontent.com/23092112/59009437-87eddd80-8868-11e9-9d54-705b68a129c7.jpg)
 
 ## timer
 Show the time and money increase or decrease by animation
