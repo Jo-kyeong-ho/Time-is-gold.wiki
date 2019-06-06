@@ -53,10 +53,10 @@ We shows tutorial for user to use our apps
 
 ## main page
 user can check how money gained or lost today.
-![KakaoTalk_20190606_141036048](https://user-images.githubusercontent.com/23092112/59008577-dd74bb00-8865-11e9-9306-2659e98f1cbe.jpg))
+![KakaoTalk_20190606_141035711](https://user-images.githubusercontent.com/23092112/59008579-df3e7e80-8865-11e9-8a52-c22e54dbbc72.jpg)
 ## toolbar
 user select which function to execute.
-
+![KakaoTalk_20190606_141036048](https://user-images.githubusercontent.com/23092112/59008577-dd74bb00-8865-11e9-9306-2659e98f1cbe.jpg))
 ## value timer setting
 User select which behavior to take valuable 
 and select to use saved settings or make new setting with rest time 
