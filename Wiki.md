@@ -63,17 +63,24 @@ user select which function to execute.
 User select which behavior to take valuable 
 and select to use saved settings or make new setting with rest time 
 
-![KakaoTalk_20190606_141030594](https://user-images.githubusercontent.com/23092112/59009096-4f013900-8867-11e9-9981-df2a257b41ee.jpg)
+![KakaoTalk_20190606_141035711](https://user-images.githubusercontent.com/23092112/59009189-8f60b700-8867-11e9-9de8-ebc67bfce46a.jpg)
+
 
 ## waste timer setting
 User select which behavior to take invaluable or not.
 and select to use saved settings or make new setting
 
+![KakaoTalk_20190606_143517912](https://user-images.githubusercontent.com/23092112/59009387-583ed580-8868-11e9-944e-30afe78dccf7.jpg)
+
 ## valuable mode - take picture
 user takes picture and save pictures to compare images later 
 
+![KakaoTalk_20190606_142937552](https://user-images.githubusercontent.com/23092112/59009223-a3a4b400-8867-11e9-9c5b-0860d97a7f7c.jpg)
+
 ## valuable mode -show picture
 app shows the picture that taken before activity to user to confirm which pictures has taken
+
+![KakaoTalk_20190606_142937552](https://user-images.githubusercontent.com/23092112/59009355-32193580-8868-11e9-9e8b-77fc7dec2589.jpg)
 
 ## timer
 Show the time and money increase or decrease by animation
@@ -89,11 +96,20 @@ the gained money will be gone and timer finishes.
 
 if user success to compare images user can gain money continuously
 
+![KakaoTalk_20190606_143217122](https://user-images.githubusercontent.com/23092112/59009286-ec5c6d00-8867-11e9-912f-5f9fa869113b.jpg)
+
+
 ## result page
 app shows how much money user get or lost by activity.
 
+![KakaoTalk_20190606_141034818](https://user-images.githubusercontent.com/23092112/59009297-f7170200-8867-11e9-80be-525f9d865efd.jpg)
+
+
 ## settings 
 User can add additional activity settings which behavior and how much wages besides default setting.
+Also we offer delete function to delete value or waste job which is saved in database.
+
+![KakaoTalk_20190606_141030594](https://user-images.githubusercontent.com/23092112/59009332-1d3ca200-8868-11e9-84b9-b11ecc94cb5f.jpg)
 
 ## account book
 User can check how much money gained or lost in specific period
