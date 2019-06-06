@@ -45,8 +45,10 @@ so we can check how valuable life we takes.
 
 *Design
 
-
 # Content
+
+## How to use?
+![](KakaoTalk_20190606_141037215.jpg)
 ## main page
 user can check how money gained or lost today.
 
