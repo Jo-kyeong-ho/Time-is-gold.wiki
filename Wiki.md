@@ -48,7 +48,7 @@ so we can check how valuable life we takes.
 # Content
 
 ## How to use?
-![](file:///C:/Users/LeeJunSu/Desktop/KakaoTalk_20190606_141037215.jpg)
+![image](file:///C:/Users/LeeJunSu/Desktop/KakaoTalk_20190606_141037215.jpg)
 ## main page
 user can check how money gained or lost today.
 
