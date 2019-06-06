@@ -114,6 +114,8 @@ Also we offer delete function to delete value or waste job which is saved in dat
 ## account book
 User can check how much money gained or lost in specific period
 
+![그림1](https://user-images.githubusercontent.com/23092112/59009695-a30d1d00-8869-11e9-8f77-7632ba052610.jpg)
+
 ### Key feature
 * user can realize how valuable life lives by money.  
 * user is checked by image comparison  
